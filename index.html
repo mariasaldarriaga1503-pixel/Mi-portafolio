@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portafolio profesional de María Camila Saldarriaga Zumaque">
+<title>María Camila | Portafolio Profesional</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif;}
+html{scroll-behavior:smooth;}
+body{background:#F5EFE6;color:#2B1D17;line-height:1.6;}
+header{background:#2B1D17;color:#F5EFE6;padding:18px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;}
+header h2{font-size:20px;}
+nav a{color:#F5EFE6;text-decoration:none;margin-left:22px;font-size:14px;}
+nav a:hover{color:#B9654B;}
+.inicio{background:linear-gradient(120deg,#2B1D17,#493126);color:#F5EFE6;padding:100px 8%;display:flex;justify-content:space-between;align-items:center;gap:40px;}
+.inicio h1{font-size:45px;margin-bottom:15px;}
+.inicio p{max-width:650px;font-size:18px;color:#F5EFE6;}
+.foto-perfil{width:260px;height:330px;object-fit:cover;object-position:center top;border-radius:24px;border:5px solid rgba(255,249,242,0.9);box-shadow:0 12px 30px rgba(0,0,0,0.25);flex-shrink:0;}
+.boton{display:inline-block;background:#B9654B;color:#FFF9F2;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:25px;border:none;cursor:pointer;}
+.boton:hover{background:#8F4937;}
+section{padding:65px 8%;scroll-margin-top:80px;}
+.titulo{color:#2B1D17;font-size:30px;margin-bottom:25px;}
+.sobre-mi{display:grid;grid-template-columns:2fr 1fr;gap:25px;}
+.tarjeta{background:#FFF9F2;padding:28px;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,0.06);}
+.datos p{margin-bottom:12px;}
+.formacion{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.formacion-item{background:#FFF9F2;padding:25px;border-radius:15px;border-left:5px solid #B9654B;box-shadow:0 5px 20px rgba(0,0,0,0.06);}
+.formacion-item h3{color:#2B1D17;margin:15px 0 10px;}
+.etiqueta-curso{background:#2B1D17;color:#F5EFE6;}
+.proyectos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.proyecto{background:#FFF9F2;padding:25px;border-radius:15px;border-top:5px solid #B9654B;box-shadow:0 5px 20px rgba(0,0,0,0.06);transition:transform 0.3s;}
+.proyecto:hover{transform:translateY(-6px);}
+.proyecto h3{color:#2B1D17;margin:15px 0;}
+.etiqueta{background:#F1DDD3;color:#6F3B2D;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:bold;}
+.experiencia{background:#FFF9F2;padding:30px;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,0.06);}
+.habilidades{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;}
+.habilidades span{background:#F1DDD3;padding:9px 14px;border-radius:8px;color:#4A3026;font-size:14px;}
+.contacto{background:linear-gradient(120deg,#2B1D17,#493126);color:#F5EFE6;text-align:center;border-radius:18px;padding:45px 25px;}
+.contacto h2{font-size:30px;margin-bottom:12px;}
+.contacto p{margin-bottom:10px;}
+.redes-sociales{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:22px;}
+.redes-sociales a{display:inline-block;color:#F5EFE6;text-decoration:none;background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.4);padding:10px 18px;border-radius:9px;font-weight:bold;transition:background 0.2s,transform 0.2s;}
+.redes-sociales a:hover{background:#B9654B;color:#FFF9F2;transform:translateY(-2px);}
+footer{background:#2B1D17;color:#F5EFE6;text-align:center;padding:22px;}
+
+@media (max-width:800px){
+header{flex-direction:column;gap:12px;}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;}
+nav a{margin:0;}
+.inicio{flex-direction:column-reverse;text-align:center;padding:65px 8%;}
+.inicio h1{font-size:34px;}
+.foto-perfil{width:220px;height:280px;}
+.sobre-mi,.proyectos,.formacion{grid-template-columns:1fr;}
+}
+
+@media print{
+@page{size:A4;margin:12mm;}
+header,.boton{display:none !important;}
+body{background:#F5EFE6;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+.inicio{background:#F5EFE6;color:#2B1D17;padding:30px;}
+.inicio p{color:#2B1D17;}
+.foto-perfil{width:190px;height:245px;box-shadow:none;border:2px solid #B9654B;}
+section{padding:25px;}
+.tarjeta,.proyecto,.experiencia,.formacion-item{box-shadow:none;break-inside:avoid;}
+.contacto{background:#F5EFE6;color:#2B1D17;border:1px solid #2B1D17;}
+.contacto h2{color:#2B1D17;}
+.redes-sociales a{color:#2B1D17;border-color:#B9654B;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>MC | PORTAFOLIO</h2>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#sobre-mi">Sobre mí</a>
+<a href="#formacion">Formación</a>
+<a href="#proyectos">Proyectos</a>
+<a href="#experiencia">Experiencia</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<div class="inicio" id="inicio">
+<div>
+<h1>María Camila<br>Saldarriaga Zumaque</h1>
+<p>Estudiante de séptimo semestre de Administración Tecnológica en el ITM, interesada en conectar la tecnología, la gestión y la innovación.</p>
+<a href="#proyectos" class="boton">Conoce mis proyectos</a>
+<button type="button" class="boton" onclick="imprimirPortafolio()">Descargar portafolio en PDF</button>
+</div>
+
+<img
+src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABsSFBcUERsXFhceHBsgKEIrKCUlKFE6PTBCYFVlZF9VXVtqeJmBanGQc1tdhbWGkJ6jq62rZ4C8ybqmx5moq6T/2wBDARweHigjKE4rK06kbl1upKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKSkpKT/wgARCAEsAPADASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAECAwQF/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECA//aAAwDAQACEAMQAAAB9EICgAAAAAAAAAAAQmEkKAAAAAZeaehj5sHqdXg3PdeL1HoK2AAAESAAAAAHPp5BFAgkiddpeV04F/U8bSz2lbAAAgkAAAAxOHmmpESJ3r251WdIzqlNanDTq5N47vR8P3LAABBIAAAHn+h45lEwRpn1y76ZWzrSthWt4lw4u/j1nP2PH9DWe8ACJgkAAAGfj+h5wiYJ7ubfOts6Qt98toijAnm6MLMunn01n2lbAEAkAAAoeXhAtE6S731tnfLXqlM9YLhhvCYZ9HPZW1J1n2tOfcmAAkAADDfE8W1ZJ7OLvzre1LZ0rNRfK5lauhXm6+WuO1L759/f4/sAAEgAAcvV5Zx1mC3peZ2511StnUTTGts86Na6c28k8XV52sxas6xf2fE9k2ABIAAHL1eeefW0DTO0vp34+jG9qXGGfRF1htHOzTkvTXOS1dPqU1AAJAAKlfI7vOKwC1LS9O2HVnV9MktopmU4tK7xEXmylrQdfZ5XWegzuSCQAVznzSmdqlE1hat16Ovk686vEpc8d8Tkmt94i15l15fVjWfIj1Knn91rG18tSwGd8SPN9TyRVBVMQvXZdOnHXG9FZK5bVOGeqms4WTZ6OkWshITEgkEkZXzMObfjKVmBK8ttqa51pat5UoJRBNJ57InWa671trBMACYkTEkY7QcfFvyla3zJ2x6JdbLZ1e0WlElUwYTW9kytL0aZ6b5hQACYqWz58TPntUrSZItFo6tOLumr3ytLeayIRLjN8LOi1bRtrjrvEk1ExJAI4evA05O/zjkmLFVxRv0RydsznQlazAmFojPa1cnRe9kbFymFAAV4+3hO3j7KnjTMDbP0C+sSTMBMSIkACCYBMSICYmCQV4+mh0A87m9PnMPR4+w0AAJISISITAAABMJCJP/EACgQAAIBAwQBBQADAQEAAAAAAAECAAMQERIgMDEhBBMiMkAjM0EUYP/aAAgBAQABBQL/AMU1VBP+gQeoWA5/S7hI9Vm2BiIKjRa5isG/LVqaITngVipRw4/E7aFJydgWaYUhWyPoYHUPw1m1PsVZi5EYYt6Zvw1W0psVcwbXFkOG/B6g+bqMkDc0PconNPnc5a9PxNUDDaY1vTHnc4S47VZpEKweILZhcR7UThub1B8XSFsT3BNUFmmMzQI64snY65azZe6DxpmgTRALPNRzqMY5EHafXkc6VvTGSNzTEKwiC1I5Xkrf13p9bmgtUEFvTnlrf1zMHa7DMmZhg6lTq1E4bkrsAmbf6nW4TNqpuPBT6cdYfKxlE/GxGZ8oTMzVBGhOTekMJx1lypuhwQbkQzEC2qHZTp5gGBx122qYDtMd8bBE+vGTHOTsSwOyo+N1N2iNq4u5XaHalsWzC0NhMRhiwOJRf5a14DHfQCc7REguYb4ghTIKldgq+FOrcTgVT8iNJ2CLBcwz/eoL4ntLPZWeyJ7KxU07XOFmf5CcnYIsFzDGEzMQZyvG/lR8kbwdgEAgGzE0zTNAhQiK3kcZxNWg1CGY7BBwGFswJiDiIsf5C3dxBw/c4AsOuKp9PrSaG4uNzweBZeuNxpsbrcbn2L1xEypUzY26gMU54H6F064GYLDVjBjPENzFEXw3+QHcPibJwGBTUMreLdzGxUggmNzLkKcWXve/0p/SV+4LrTLT2cTQbDdgzSZ7eYEA4W6o2rjxdFzFH5j1S+8cZDC2PKj87dUftasvkTp16/NU+lHqzSmoxWGCn1/ILf/EABsRAAICAwEAAAAAAAAAAAAAAAEwEBEgQFAA/9oACAEDAQE/AeNXqaBJWMCsOEU0YlQmoLb0D1xrF18P/8QAGxEBAAEFAQAAAAAAAAAAAAAAATAQESBAUGD/2gAIAQIBAT8B415lqRuBG6F5WdxN0kfH24f/xAAjEAABBAIBBQADAAAAAAAAAAABABEwQCExIBASIkFhAlBg/9oACAEBAAY/Av4ra0beV84bWyvJYq/YcVHTmJ04pfBJ23gaLTCgTMRObzcvdgyaok3jRaX8ocVW9mZuAvCy3DMrSnhi8wysx9tMutwNe+lN7WaWuGOJXcnlx0xO0+Exk30efEuVjQn+TFlhC7jUwoYt5XiF5Gg0ncVikxiKAh0tc9St0H7p7p5Cx//EACUQAAIBAwQDAQADAQAAAAAAAAABERAhMSAwQVFAYXGBkaGxYP/aAAgBAQABPyH/AInB2r4PjBx3TQhJTt5Ka6/RzsdNCaE0CGCWwldoQS0+KlIRc0ty9KRFxE6/gTFfq8NbG/Bzsj0QTipGIQxCfotOB+FhuhDqkTCiQRQnUut+brwZl8uy05jwLGhkip6cZnwJ16j0ZEJUegkU/GW8D349CJJZFHaE5HVRYdP9zfmnodVkJSPQL4JMNIxqjsDJ0jd+Ne+hbyJ5FjISvDkeRKw0HuOwVhVaUe968raIQ1eUP3HQiUHAxBCF+kymxLqicDwjMG76UQ3Lmt0EGiCKpcuQiMESZgIvO7/VokPIgVZMkWoSw0WHXl3ST8BDh9pLYRNEsOBQTFaXOgy1xVdY3Hr8g+lMaAoVGhqRIEGyd0IaBjyz1uRP70JYdCpGySjjJDlMi+yxxkSUNBMsVfoNy8dVPB88mQnSQn9PgvSyYRZaaH3csEQt3OnAiJUEMapYRI5JlS5ohLipLuLE8Emx04FRFOa4iyOW5YsjV6IxhB8oRG1P4IbOc6SoSouhuOgvZBY5L3LMqjHlOGJwFJciGxd/oV7eET5eR1ekNCC2HEiVCNND+AeXx3VNkaLohSsartnAhjkvyHwZDrl62xFcZEDlCVhlscifs+wugRyL90zIWG+eBxtjWN5Yx0whcVJJGGLkhTyqCQSJbTGl+i/MT1Are2TCJpkkdZS0GGo2F+YdBAliKRrbSyzkgmJexPQCgSkUW4tcFdjXhTMblmG0p35LcF9HbFZzEVBXGuyRUILIhaW4Rf0hIQkcGLRGpiubIbXwCqz1epUrAtZ4VhIEhUw7bwOZr8eiZd6HmtC6MNLMvoQqY9tSFSWQhjI0xCxCSmKzQnD0sXLoeRbYoloJbMf0XtwIf8BuCRdjSdg2LBEjj0cDMaGpQ11h4FTJ7DQmyZFhJKy3HcE3LGMIQQSxzcujEYWrnhT2b+qPKwkkrCuLokDp6lCfCGQ5ENcjkSSSSJPpnuHrHzNHuDFVpSXXo5USO6HYVMpkAqrLIRC6IXW5zXIZR4JdEH0QpRpJaFvvKq0MJLDmks1yZi5RfEOrAiR5YxJTGFbV5EQDF4uFP//aAAwDAQACAAMAAAAQP+888888888iAC388+++8u+Wa0OAAQ+8+88gKsZWScgAE888+8e0KyGu6AAE88+86walZSZwAAU+8+8+QXM+D7EIA888+4mW4z0f7AEc88++ocL/AF677AOPOPPPOABshTCqFGEIPPPOAalggAN3EAAPPOsCTnQqvRQIBAPOBIJyjXBqQpNEEPOMCZzbuIvYZPDCOHIBQjmphmVJJDKIKFDcE8irr+o/LBKGLHHyTaYhrx+KPPjDEB90cW2tBwOPIOBnBKAEEJHKHIPDBKBPDGMMNKFPGCP/xAAeEQEAAgICAwEAAAAAAAAAAAABABEQMCExIEFQUf/aAAgBAwEBPxD4xCjb7HIrWOZe6OJxOsN1qFypTCRvf6au+AuXiVHxWohzOoMi+2LeohlXrIYcVqCGUdRDwZX7ue8Pegg34dOO2ghWbikoRb+F/8QAHxEBAAICAwADAQAAAAAAAAAAAQAREDAgITFAQVBR/9oACAECAQE/EPxmBPgCvWupTK2l3O8lalqXkMK1zge7BKjDqYlYuewK1uRWtyMXqY5HUx4Ev+aXj9YNKcPTB5pbzUBnaBX4X//EACgQAQACAgEEAQQDAQEBAAAAAAEAESExQRBRYXGBIDCRoUCxweFg0f/aAAgBAQABPxD/AMSoLWgitN3bKc1e6JQye7mDTKyJL/kXuzgNsRQ8JFz5iy3vK8nYMdwH3GA/NBA5x4/i4zqMHbzH7k2vMWMqUuYvJGluIvMPPjngw09PJsf4e+LQ7seC0tYscQIJY2TASqnanFxcczVnw7kaKws/hXgr+Q7vQzzLo7LMQxVSpGxDRxMwGOlbuPyOf4NNNfsIuI5YwI9A/wDqCaCVEiQS1xmHJ2Yh/AwQCac/wKWcG32xcEWbZViYggK6FTBjqJDYy48y9S2XaLfH31oi92KixgRDslDOIjhAFjBcqJUxMqXzGYH9Pv8AfMVe4s5ld4xSDvANzDkPuJyKmMFqUIpuGasUqd5zLtxdPz9+nnLt9E2xxHsTjtSpEEyODeJ+lT0G7KUU7VAzC4BeJ2hHS9TzYfdZizeF8QY95TYG3UpCIWCzNQC7gEMqO0qsvmDpGuIzArYlrUilUz0Mx4wjEDg+73hwe4yLKtwzDBbMj0Qw6GUDMEMkuqzWSzswiNO1yvR3LpO9wgHek7fdXw/3xLzUxXxFdJUOmrIlTGFq2EDm5daGkDF2ipSPeZ7sfeFCsI1v+kF5yqXU0i20RR1uUhzm2qmYOHtHiuHCaxCXtMG5sij+/JFYTSfctBYVTglWI98y6HtmUQ+IErEXsjkhGtzIuxgPOZimGUg9sNzslK7GZaux9tj27abe8TMcs0JTLeDFCqiYEJpIsJflU4TfMsbBAAFEUFxfEAM8kuJtLrMtXxEtORddvuEmI5qzC4EyHuJdy3BBGWTZC2w94EAhTmNucooB4lY3oZTPggQ1GVIOWFfuADoK+2tGYjQcOagvLObmvnNvmN3CX8x2QZmSUMpA0MrRBpVvLp2Swj3m/Vlq7ftqBbMhYBf/AFmX8LGXFx7n+pxivEEZJxOGISyXd4i0QTt/pEpFXmGycSpGqgXMMw5VA09pXwW9faBetce4wtgraI5ejqcZtMUyl81wBqXQYh55rBwMcMGehmGBBYECqDSQQIM8tZgmy5zqDeT689XeUdpRisIOrWnc9YxnCb+pvBggdCrepmWV4itO0RJmQuvC1TKW09EaAvsajLqXqtqE+1Tgt+WHtu76Votg4dj2doOS3g6exOxJnxMTt0d1Agb/ADDTFiEZmw594FDlZkhPmJEAS8k/W7wG9vxGiR6xOBWV6fSUM3+Y/bDkyH6RYrVS7mqYug/7EfIioPeZHmyuZlFmiJR7g5OWUAmCR46GCmHJiVXqdymGaHJJ6loVFnECq54zDPH7ld4BAvhx0P0JrumovslalM4vJXDBpKrnvB5I21YTHeOXiJdwS16VXSrjBPEYanfCIZZ25mBBvcKmL8sB2JRWo+BCHr6KmoD5l9hgzbhPMYHws12jsYxXuIM8cS7c6hFuuJlowSmkNECBCXLvozurzMmyu+I3/OYceWiV4ieJrdTzRD10PXU00HMKPC+EHnld0C0od4q3SogMVGJ/sN1Uop8w4eunbqxYKLxG0LWx/wAlBASuUOnBUK79K8Rp6lQ9z5nPT0lBMDU0CmV92Aqyll3WJWu034irBCNd4RZHYNQdDonESLTtdHuHxLbBUrEd87UPXXE16j66G5zGbh5mSxX8naAK3iV0YOYyyQ3f5iEJxYNiZCVAldX6fpECcYrj6OYkrz0Oi94Zd4iCbViw0aiLKVREC45P66CSvObxGqTDBh0YomDaslUe8MqXWXphUK+o3FoR+4m5NImDr3WiG5RQxnmVtCKWCqGr1HZiqloujFMVp4jkHGYXYS1Av8D3l7cS4sWYicVtbmcCYC9rgkv6hd0Fs3DHBxUtROi8HzAGnz4IlReIdjbKfcylCKa/EKnRBRUGvZqExYBhqL0qBVp2PaJ840PeAly7cLK3M4mYR63LYN3/AKlqt3b4uVjADiXlyNROCUKgtlUVHP2Ru2nnENtfWZzg+Iq0dxMotysLRGm+IPqAnA9sRYnoubAfaACgojM9DqX09wOGaRU8wyhNytTC/uC0WJeYyCwwCAVEm4MuU9jLNh+J4n4nifiUHHS5cvrupxNPRap0zP1GJoObuHQ2w1eSM6pA0nmG8diUHbDoAwE8EDz0WCvt8TncqGibHnqC+wxwslzY8RMZlANaX5h1ecQeAsCrAlfRmZmZn6yVEgzXHEwnRBDkqK0NpD/CYCwlJpa/EueBZ+YxClit3k6bjuvunEdztCOmZFYbn//Z"
+alt="Fotografía de perfil de María Camila Saldarriaga Zumaque"
+class="foto-perfil">
+</div>
+
+<section id="sobre-mi">
+<h2 class="titulo">Sobre mí</h2>
+<div class="sobre-mi">
+<div class="tarjeta">
+<p>
+Soy estudiante de séptimo semestre de Administración Tecnológica en el ITM, con habilidades destacadas en comunicación efectiva y un fuerte compromiso con el cumplimiento de metas y la mejora continua.
+
+Poseo alta capacidad para trabajar bajo presión, adaptarme rápidamente a nuevas herramientas tecnológicas y mantener siempre un enfoque estratégico orientado a resultados.
+</p>
+</div>
+<div class="tarjeta datos">
+<p><strong>Nombre:</strong><br>María Camila Saldarriaga Zumaque</p>
+<p><strong>Formación:</strong><br>Administración Tecnológica</p>
+<p><strong>Institución:</strong><br>ITM</p>
+<p><strong>Semestre:</strong><br>Séptimo</p>
+<p><strong>Lugar de nacimiento:</strong><br>Medellín, Antioquia</p>
+<p><strong>Contacto:</strong><br>3015205640</p>
+</div>
+</div>
+</section>
+
+<section id="formacion">
+<h2 class="titulo">Formación profesional</h2>
+<div class="formacion">
+<div class="formacion-item">
+<span class="etiqueta">Formación técnica</span>
+<h3>Auxiliar administrativo</h3>
+<p>Base sólida en procesos administrativos, organización de la información y apoyo a la gestión de las áreas de trabajo.</p>
+</div>
+<div class="formacion-item">
+<span class="etiqueta etiqueta-curso">En curso</span>
+<h3>Administración Tecnológica</h3>
+<p>Actualmente cursando séptimo semestre en el ITM, integrando la gestión organizacional con la tecnología y la innovación.</p>
+</div>
+<div class="formacion-item">
+<span class="etiqueta">Certificación</span>
+<h3>Inglés nivel C1</h3>
+<p>Certificación en nivel avanzado del idioma, que respalda mi comunicación profesional y el acceso a oportunidades globales.</p>
+</div>
+</div>
+</section>
+
+<section id="proyectos">
+<h2 class="titulo">Mis proyectos</h2>
+<div class="proyectos">
+<div class="proyecto">
+<span class="etiqueta">Proyecto pasado</span>
+<h3>Aprendizaje y certificación de inglés hasta nivel C1</h3>
+<p>Proceso de formación y práctica constante para alcanzar un nivel avanzado en el idioma, fortaleciendo la comunicación profesional y el acceso a información y oportunidades globales.</p>
+</div>
+<div class="proyecto">
+<span class="etiqueta">Proyecto presente</span>
+<h3>Portafolio Web Profesional</h3>
+<p>Construcción y publicación de un portafolio digital con perfil profesional, trayectoria, exportación a PDF y despliegue en un repositorio gratuito.</p>
+</div>
+<div class="proyecto">
+<span class="etiqueta">Proyecto futuro</span>
+<h3>Formación en Analítica de Datos</h3>
+<p>Cursar analítica de datos para complementar mi formación en Administración Tecnológica y aplicar el análisis de información a la mejora de procesos y toma de decisiones.</p>
+</div>
+</div>
+</section>
+
+<section id="experiencia">
+<h2 class="titulo">Experiencia profesional</h2>
+<div class="experiencia">
+<h3>Gestión de cartera y atención al cliente</h3>
+<p>
+Seguimiento a cuentas, negociación y comunicación enfocada en el cumplimiento de objetivos y recuperación de cartera bajo presión.
+
+Atención telefónica y resolución de solicitudes sobre procesos bancarios, garantizando claridad en la información, seguimiento oportuno y cumplimiento de protocolos.
+</p>
+<div class="habilidades">
+<span>Comunicación efectiva</span>
+<span>Negociación</span>
+<span>Atención al cliente</span>
+<span>Orientación a resultados</span>
+<span>Adaptabilidad tecnológica</span>
+<span>Trabajo bajo presión</span>
+<span>Mejora continua</span>
+</div>
+</div>
+</section>
+
+<section id="contacto">
+<div class="contacto">
+<h2>¡Conectemos!</h2>
+<p>Estoy abierta a nuevas oportunidades para aprender, aportar y seguir creciendo profesionalmente.</p>
+<p><strong>Teléfono:</strong> 3015205640</p>
+<a href="https://wa.me/573015205640" target="_blank" rel="noopener noreferrer" class="boton">Contactar por WhatsApp</a>
+<div class="redes-sociales">
+<a href="https://www.instagram.com/mariac_0628/" target="_blank" rel="noopener noreferrer">Instagram: @mariac_0628</a>
+<a href="https://www.tiktok.com/@camilasaldarriag06" target="_blank" rel="noopener noreferrer">TikTok: @camilasaldarriag06</a>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© <span id="year"></span> María Camila Saldarriaga Zumaque. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+function imprimirPortafolio() {
+    window.print();
+}
+</script>
+
+</body>
+</html>
